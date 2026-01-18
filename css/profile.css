@@ -1,0 +1,72 @@
+body{
+    font-family: Arial;
+    background: linear-gradient(135deg, #3c476d, #F8FAFC);
+    margin: 0;
+}
+.menu{
+     background-color:  #0f1a33;
+     padding: 10px;
+}
+
+.menu ul{
+    list-style: none;
+    display: flex;
+    align-items:center;
+    gap:15px;
+}
+
+.menu ul li a{
+    color: white;
+    margin-right: 15px;
+    padding: 5px;
+    align-content: flex-end;
+    justify-content: flex-start;
+}
+.menu ul li:hover{
+    background-color: #2563EB;
+    border-radius: 5px;
+}
+.profile-container{
+    background-color: #0f1a33;
+    color: white;
+    padding: 30px;
+    width: 340px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 40px auto 100px;
+}
+
+.profile-container h2{
+    color: white;
+    margin-bottom: 20px;
+}
+
+.profile-container input,
+.profile-container select,
+.profile-container textarea{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 4px;
+    border: none;
+}
+
+.profile-container textarea{
+    resize: none;
+    height: 70px;
+}
+
+.profile-container button{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.profile-container button:hover{
+    background-color: #1d4ed8;
+}

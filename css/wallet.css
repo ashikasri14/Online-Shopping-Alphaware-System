@@ -1,0 +1,133 @@
+body{
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(135deg, #3c476d, #F8FAFC);
+}
+.menu{
+    background-color: #0f1a33;
+    padding: 12px;
+}
+
+.menu ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.menu ul li a{
+    color: white;
+    cursor: pointer;
+    padding: 8px 12px;
+}
+
+.menu ul li:hover{
+    background-color: #2563EB;
+    border-radius: 6px;
+}
+.wallet-container{
+    max-width: 420px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.wallet-container h1{
+    color: #1E293B;
+}
+
+.wallet-balance{
+    background: #FFFFFF;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.wallet-balance p{
+    color: #64748B;
+    margin: 0;
+}
+
+.wallet-balance h2{
+    color: #2563EB;
+    margin-top: 10px;
+}
+
+.wallet-actions{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.wallet-actions button{
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #2563EB;
+    color: white;
+}
+
+.wallet-actions .withdraw{
+    background: #DC2626;
+}
+
+.wallet-history{
+    background: #FFFFFF;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.wallet-history h3{
+    margin-bottom: 15px;
+    color: #1E293B;
+}
+
+.txn{
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.txn.credit{
+    color: #16A34A;
+}
+
+.txn.debit{
+    color: #DC2626;
+}
+.bottom-nav{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0F172A;
+    display: flex;
+    justify-content: space-around;
+    padding: 8px 0;
+    box-shadow: 0 -5px 15px rgba(0,0,0,0.2);
+}
+.bottom-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    color: #CBD5E1;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.bottom-item img{
+    width: 22px;
+    height: 22px;
+}
+.bottom-item:hover{
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+.bottom-item.active{
+    color: #38BDF8;
+}

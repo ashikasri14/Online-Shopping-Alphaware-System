@@ -1,0 +1,109 @@
+body{
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #020617, #0F172A);
+    color: white;
+}
+.m{
+    background-color: #E2E8F0;
+    padding: 10px;
+}
+
+.m ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+   
+}
+
+.m ul li{
+    cursor: pointer;
+    padding: 6px 10px;
+    color: #1E293B;
+}
+
+.m ul li:hover{
+    background-color: #CBD5E1;
+    border-radius: 6px;
+}
+
+.menu-icon{
+    fill: #1E293B;
+    cursor: pointer;
+    transition: transform 0.3s ease, fill 0.3s ease;
+}
+
+.menu-icon:hover{
+    transform: rotate(90deg);
+    fill: #2563EB;
+}
+
+
+
+.container{
+    padding: 20px;
+}
+
+.title{
+    text-align: center;
+    margin-bottom: 25px;
+    color: #38BDF8;
+}
+.product-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+.product-card{
+    background: #F8FAFC;
+    color: #020617;
+    padding: 15px;
+    border-radius: 14px;
+    position: relative;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    transition: transform 0.3s;
+}
+
+.product-card:hover{
+    transform: translateY(-6px);
+}
+
+.product-card img{
+    width: 200px;
+    height:160px;
+    object-fit:contain;
+}
+.offer-badge{
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #EF4444;
+    color: white;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+.rating{
+    color: #FACC15;
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+.rating span{
+    color: #475569;
+    font-size: 12px;
+}
+.price{
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.old-price{
+    text-decoration: line-through;
+    color: #64748B;
+    font-size: 13px;
+    margin-right: 6px;
+}
+

@@ -1,0 +1,106 @@
+body{
+    font-family: Arial;
+    margin: 0;
+   background: linear-gradient(135deg, #3c476d, #F8FAFC);
+}
+.menu{
+     background-color:  #0f1a33;
+    padding: 10px;
+}
+
+.menu ul{
+    list-style: none;
+    display: flex;
+    align-items:center;
+    gap:15px;
+}
+
+.menu ul li a{
+    color: white;
+    margin-right: 15px;
+    padding: 5px;
+    align-content: flex-end;
+    justify-content: flex-start;
+}
+.menu ul li:hover{
+    background-color: #2563EB;
+    border-radius: 5px;
+}
+#search{
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+.profile-icon{
+    fill: white;
+    cursor: pointer;
+}
+
+.m{
+     background-color: #E2E8F0;;
+    padding: 10px; 
+}
+.m ul{
+     list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.m ul li{
+    color: #1E293B;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+.m ul li:hover{
+    background-color: #CBD5E1;
+    border-radius: 6px;
+}
+ .contact-container {
+     width: 400px;
+     background: white;
+     padding: 25px;
+     margin: 80px auto;
+     border-radius: 20px;
+}
+.contact-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+input, textarea {
+    width: 350px;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid black;
+    font-size: 14px;
+}
+textarea {
+    resize: none;
+    height: 100px;
+}
+button {
+    width: 350px;
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background: #0056b3;
+}
+.bottom-nav{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0F172A;
+    display: flex;
+    justify-content: space-around;
+    padding: 8px 0;
+    box-shadow: 0 -5px 15px rgba(0,0,0,0.2);
+}
